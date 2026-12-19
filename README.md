@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/VimukthiPramudantha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-mobile-apps-dark.svg"><img src="assets/project-my-mobile-apps-light.svg" width="49%" alt="Mobile Apps"></picture></a>&nbsp;<a href="https://github.com/VimukthiPramudantha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-desktop-apps-dark.svg"><img src="assets/project-my-desktop-apps-light.svg" width="49%" alt="Desktop Apps"></picture></a>
-
-<a href="https://github.com/VimukthiPramudantha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-web-apps-dark.svg"><img src="assets/project-my-web-apps-light.svg" width="49%" alt="Web Apps"></picture></a>&nbsp;<a href="https://github.com/VimukthiPramudantha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-browser-extensions-dark.svg"><img src="assets/project-my-browser-extensions-light.svg" width="49%" alt="Browser Extensions"></picture></a>
+<a href="https://github.com/VimukthiPramudantha/AudioFork"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-audiofork-dark.svg"><img src="assets/project-audiofork-light.svg" width="49%" alt="AudioFork"></picture></a>&nbsp;<a href="https://github.com/VimukthiPramudantha/Bioryx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bioryx-dark.svg"><img src="assets/project-bioryx-light.svg" width="49%" alt="Bioryx"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
@@ -18,7 +16,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<a href="https://www.facebook.com/VimukthiPramudantha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Connect on Facebook"></picture></a>&nbsp;&nbsp;<a href="https://github.com/VimukthiPramudantha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
+<a href="https://vimukthipramudantha.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/VimukthiPramudantha?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
 <a href="https://metawka.github.io/expressive-profile/?from=VimukthiPramudantha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
