@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.22" height="88" viewBox="0 0 283.22 88" role="img" aria-label=""><title></title><style>text{font-family:G,R,'Google Sans','Segoe UI',Roboto,sans-serif;font-variation-settings:'ROND' 100}
-=======
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.66" height="88" viewBox="0 0 178.66 88" role="img" aria-label=""><title></title><style>text{font-family:G,R,'Google Sans','Segoe UI',Roboto,sans-serif;font-variation-settings:'ROND' 100}
->>>>>>> 4ff32e728302584889798f088a088c0ba9271d57
 .up{animation:up .8s cubic-bezier(.05,.7,.1,1) both}
 .pop{transform-box:fill-box;transform-origin:center;animation:pop .6s cubic-bezier(.34,1.56,.64,1) both}
 .fade{animation:fade .9s ease both}
@@ -22,8 +18,4 @@
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes wght{from{font-variation-settings:'ROND' 100,'wght' 400}to{font-variation-settings:'ROND' 100,'wght' 760}}
 @keyframes wave{from{transform:translateX(0)}to{transform:translateX(-48px)}}
-<<<<<<< HEAD
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="-40" width="323.2" height="88" rx="32" fill="#fff0f3"/></svg>
-=======
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="-40" width="218.7" height="88" rx="32" fill="#fff0f3"/></svg>
->>>>>>> 4ff32e728302584889798f088a088c0ba9271d57
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="-40" width="218.7" height="88" rx="32" fill="#f0f4f8"/></svg>
