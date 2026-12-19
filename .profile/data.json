@@ -1,0 +1,362 @@
+{
+ "key": "65f596ef",
+ "stars": 5,
+ "contributions": 220,
+ "repos": 9,
+ "followers": 2,
+ "languages": [
+  [
+   "TypeScript",
+   13124360
+  ],
+  [
+   "JavaScript",
+   4090388
+  ],
+  [
+   "Kotlin",
+   1935099
+  ],
+  [
+   "CSS",
+   1476445
+  ],
+  [
+   "Rust",
+   1409090
+  ],
+  [
+   "HTML",
+   935147
+  ],
+  [
+   "Python",
+   229422
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 3,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 19,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 9,
+  "longest": 16
+ },
+ "pins": [
+  {
+   "name": "my-mobile-apps",
+   "url": "https://github.com/minhtrong67/my-mobile-apps",
+   "text": "Lightweight native Android apps built with Kotlin, Jetpack Compose & Material 3 Expressive.",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "kotlin",
+    "android-apps",
+    "jetpack-compose",
+    "native-apps",
+    "firebase",
+    "sqlite",
+    "gradle",
+    "material-3-expressive-design"
+   ]
+  },
+  {
+   "name": "my-desktop-apps",
+   "url": "https://github.com/minhtrong67/my-desktop-apps",
+   "text": "Lightweight Tauri 2, Rust & React desktop apps styled with Material Design 3 and Fluent Design.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "desktop-app",
+    "tauri-v2",
+    "rust",
+    "tailwindcss-v4",
+    "typescript",
+    "react",
+    "fluent-design",
+    "material-3-expressive-design",
+    "webview",
+    "claude"
+   ]
+  },
+  {
+   "name": "my-web-apps",
+   "url": "https://github.com/minhtrong67/my-web-apps",
+   "text": "Installable React, Vite & Firebase web apps (PWAs) styled with Material 3 Expressive.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "tailwindcss-v4",
+    "firebase",
+    "pwa-app",
+    "react",
+    "web-app",
+    "javascript",
+    "material-3-expressive-design",
+    "typescript"
+   ]
+  },
+  {
+   "name": "my-browser-extensions",
+   "url": "https://github.com/minhtrong67/my-browser-extensions",
+   "text": "Lightweight, privacy-first Manifest V3 Chromium extensions styled with Material Design.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "chrome-extension",
+    "html-css-javascript",
+    "manifest-v3",
+    "material-design"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "minhtrong67",
+   "url": "https://github.com/minhtrong67/minhtrong67",
+   "text": "Auto-updated GitHub profile README powered by Expressive Profile and GitHub Actions.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "github-profile"
+   ]
+  },
+  {
+   "name": "my-mobile-apps",
+   "url": "https://github.com/minhtrong67/my-mobile-apps",
+   "text": "Lightweight native Android apps built with Kotlin, Jetpack Compose & Material 3 Expressive.",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": [
+    "kotlin",
+    "android-apps",
+    "jetpack-compose",
+    "native-apps",
+    "firebase",
+    "sqlite",
+    "gradle",
+    "material-3-expressive-design"
+   ]
+  },
+  {
+   "name": "my-web-apps",
+   "url": "https://github.com/minhtrong67/my-web-apps",
+   "text": "Installable React, Vite & Firebase web apps (PWAs) styled with Material 3 Expressive.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "tailwindcss-v4",
+    "firebase",
+    "pwa-app",
+    "react",
+    "web-app",
+    "javascript",
+    "material-3-expressive-design",
+    "typescript"
+   ]
+  },
+  {
+   "name": "my-desktop-apps",
+   "url": "https://github.com/minhtrong67/my-desktop-apps",
+   "text": "Lightweight Tauri 2, Rust & React desktop apps styled with Material Design 3 and Fluent Design.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "desktop-app",
+    "tauri-v2",
+    "rust",
+    "tailwindcss-v4",
+    "typescript",
+    "react",
+    "fluent-design",
+    "material-3-expressive-design",
+    "webview",
+    "claude"
+   ]
+  },
+  {
+   "name": "my-browser-extensions",
+   "url": "https://github.com/minhtrong67/my-browser-extensions",
+   "text": "Lightweight, privacy-first Manifest V3 Chromium extensions styled with Material Design.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "chrome-extension",
+    "html-css-javascript",
+    "manifest-v3",
+    "material-design"
+   ]
+  },
+  {
+   "name": "expressive-profile",
+   "url": "https://github.com/minhtrong67/expressive-profile",
+   "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "public-archive",
+   "url": "https://github.com/minhtrong67/public-archive",
+   "text": "Personal archive of scripts, Material Design 3 skills, shortcuts, and source code backups.",
+   "fork": false,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": [
+    "archived-source"
+   ]
+  },
+  {
+   "name": "my-rust-apps",
+   "url": "https://github.com/minhtrong67/my-rust-apps",
+   "text": "Fast, lightweight native Windows apps written in Rust using egui and Slint.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "desktop-app",
+    "egui",
+    "rust",
+    "slint",
+    "cargo",
+    "native-app"
+   ]
+  },
+  {
+   "name": "my-cli-tools",
+   "url": "https://github.com/minhtrong67/my-cli-tools",
+   "text": "Lightweight Windows CLI tools and everyday utilities written in C, Python, and batch scripts.",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "cli-tool",
+    "powershell",
+    "python",
+    "terminal-ui",
+    "batch-file",
+    "clang",
+    "vbscript"
+   ]
+  }
+ ]
+}
