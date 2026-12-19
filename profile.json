@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "login": "VimukthiPramudantha",
+  "seed": "#FF5CA8",
+  "seedFromAvatar": false,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Vimukthi",
+    "subtitle": "Full-time full-stack freelance developer since 2021",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "work",
+        "label": "Full-Stack Freelancer"
+      },
+      {
+        "icon": "code",
+        "label": "Tabs > Spaces"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "work",
+        "label": "Working on Freight Forwarding Management System"
+      },
+      {
+        "icon": "code",
+        "label": "Currently learning Flutter"
+      },
+      {
+        "icon": "chat",
+        "label": "Ask me about MERN stack and related technologies"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Frontend",
+        "items": [
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:javascript", "label": "JavaScript" },
+          { "icon": "brand:typescript", "label": "TypeScript" },
+          { "icon": "brand:nextdotjs", "label": "Next.js" },
+          { "icon": "brand:nuxt", "label": "Nuxt.js" },
+          { "icon": "brand:angular", "label": "Angular" },
+          { "icon": "brand:tailwindcss", "label": "Tailwind CSS" },
+          { "icon": "brand:bootstrap", "label": "Bootstrap" },
+          { "icon": "brand:sass", "label": "Sass" },
+          { "icon": "brand:html5", "label": "HTML5" },
+          { "icon": "brand:css3", "label": "CSS3" },
+          { "icon": "brand:electron", "label": "Electron" },
+          { "icon": "brand:flutter", "label": "Flutter" },
+          { "icon": "brand:wordpress", "label": "WordPress" }
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          { "icon": "brand:nodedotjs", "label": "Node.js" },
+          { "icon": "brand:express", "label": "Express.js" },
+          { "icon": "brand:php", "label": "PHP" },
+          { "icon": "brand:laravel", "label": "Laravel" },
+          { "icon": "brand:python", "label": "Python" },
+          { "icon": "brand:cplusplus", "label": "C++" },
+          { "icon": "brand:c", "label": "C" },
+          { "icon": "brand:dotnet", "label": ".NET" },
+          { "icon": "brand:ruby", "label": "Ruby" },
+          { "icon": "brand:kotlin", "label": "Kotlin" },
+          { "icon": "brand:firebase", "label": "Firebase" }
+        ]
+      },
+      {
+        "title": "DevOps & Data",
+        "items": [
+          { "icon": "brand:mongodb", "label": "MongoDB" },
+          { "icon": "brand:postgresql", "label": "PostgreSQL" },
+          { "icon": "brand:mysql", "label": "MySQL" },
+          { "icon": "brand:docker", "label": "Docker" },
+          { "icon": "brand:git", "label": "Git" },
+          { "icon": "brand:gitlab", "label": "GitLab" },
+          { "icon": "brand:linux", "label": "Linux" },
+          { "icon": "brand:gnubash", "label": "Bash" },
+          { "icon": "brand:googlecloud", "label": "GCP" },
+          { "icon": "brand:figma", "label": "Figma" },
+          { "icon": "brand:android", "label": "Android" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/VimukthiPramudantha"
+      },
+      {
+        "icon": "brand:facebook",
+        "url": "https://www.facebook.com/VimukthiPramudantha"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/vimuxx_02"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "filled"
+      }
+    ]
+  }
+}
