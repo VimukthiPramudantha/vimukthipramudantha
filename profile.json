@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "VimukthiPramudantha",
-  "seed": "#2B3B4A",
+  "seed": "#26303C",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -20,10 +20,10 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "Vimukthi Pramudantha",
-    "subtitle": "I build interfaces and useful tools.",
+    "name": "",
+    "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
-    "avatarShape": "cookie",
+    "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
@@ -193,7 +193,7 @@
         "icon": "book_2",
         "label": "All repositories",
         "url": "https://github.com/VimukthiPramudantha?tab=repositories",
-        "style": "filled"
+        "style": "tonal"
       }
     ]
   }
