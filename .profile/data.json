@@ -1,6 +1,6 @@
 {
- "key": "3e102011",
- "stars": 46,
+ "key": "ef895617",
+ "stars": 48,
  "contributions": 2312,
  "repos": 41,
  "followers": 16,
@@ -153,7 +153,7 @@
    "url": "https://github.com/VimukthiPramudantha/AudioFork",
    "text": "AudioFork is a lightweight Windows desktop utility built with \"Rust and Tauri 2\", allowing users to control audio output devices per application. It detects active audio sessions and routes apps to separate playback devices simultaneously, eliminating the need to constantly change Windows default audio settings.",
    "fork": false,
-   "stars": 46,
+   "stars": 48,
    "language": "TypeScript",
    "topics": [
     "audio",
@@ -184,7 +184,7 @@
    "url": "https://github.com/VimukthiPramudantha/AudioFork",
    "text": "AudioFork is a lightweight Windows desktop utility built with \"Rust and Tauri 2\", allowing users to control audio output devices per application. It detects active audio sessions and routes apps to separate playback devices simultaneously, eliminating the need to constantly change Windows default audio settings.",
    "fork": false,
-   "stars": 46,
+   "stars": 48,
    "language": "TypeScript",
    "topics": [
     "audio",
